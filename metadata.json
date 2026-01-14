@@ -1,0 +1,8 @@
+{
+  "name": "Book-to-Video Production Studio",
+  "description": "A professional tool for directors to convert book text into complete production packages including Armenian scripts, visual assets, and AI video prompts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
